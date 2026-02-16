@@ -1,0 +1,229 @@
+/* Thumbnail overlay cinematic — Work Page */
+.thumb-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: transform 0.4s ease;
+}
+
+.thumb-card img {
+  width: 100%;
+  display: block;
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.thumb-card:hover img {
+  transform: scale(1.12) rotate(-1deg);
+  filter: brightness(1.1) contrast(1.2);
+}
+
+.thumb-info {
+  position: absolute;
+  inset: 0;
+  background: rgba(2,6,23,0.85);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.thumb-card:hover .thumb-info {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.thumb-info h4 {
+  color: #FACC15;
+  margin-bottom: 5px;
+  font-size: 1.1rem;
+}
+
+.thumb-info p {
+  font-size: 0.95rem;
+  color: #D1D5DB;
+  text-align: center;
+  max-width: 90%;
+}
+/* Mobile & micro-interactions */
+.gallery img, .hero-images img {
+  opacity: 0;
+  transform: translateY(20px) scale(0.95);
+  animation: fadeInUp 0.8s forwards;
+}
+
+.hero-images img {
+  animation: heroFadeIn 0.8s forwards;
+}
+
+.hero-images img:nth-child(1){ animation-delay: 0.1s; }
+.hero-images img:nth-child(2){ animation-delay: 0.2s; }
+.hero-images img:nth-child(3){ animation-delay: 0.3s; }
+.hero-images img:nth-child(4){ animation-delay: 0.4s; }
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes heroFadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+}
+/* Mobile & micro-interactions for niches page */
+.gallery img, .hero-images img {
+  opacity: 0;
+  transform: translateY(20px) scale(0.95);
+  animation: fadeInUp 0.8s forwards;
+}
+
+.hero-images img {
+  animation: heroFadeIn 0.8s forwards;
+}
+
+.hero-images img:nth-child(1){ animation-delay: 0.1s; }
+.hero-images img:nth-child(2){ animation-delay: 0.2s; }
+.hero-images img:nth-child(3){ animation-delay: 0.3s; }
+.hero-images img:nth-child(4){ animation-delay: 0.4s; }
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes heroFadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(0deg) scale(1);
+  }
+}
+/* =========================
+   ABOUT PAGE — AUTHORITY MODE
+========================= */
+
+.about-hero {
+  max-width: 900px;
+  margin: 0 auto 80px;
+  text-align: center;
+}
+
+.about-hero p {
+  font-size: 1.25rem;
+  color: #D1D5DB;
+  line-height: 1.8;
+}
+
+/* About highlights gallery */
+.about-gallery {
+  margin-top: 100px;
+}
+
+.about-gallery h2 {
+  margin-bottom: 40px;
+}
+
+/* Proof section */
+.proof-section {
+  margin: 120px auto;
+  max-width: 900px;
+  padding: 60px 40px;
+  background: linear-gradient(135deg, #020617, #111827);
+  border-radius: 25px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.8);
+}
+
+.proof-section h2 {
+  margin-bottom: 25px;
+}
+
+.proof-list {
+  list-style: none;
+  padding: 0;
+}
+
+.proof-list li {
+  margin: 15px 0;
+  font-size: 1.1rem;
+  color: #E5E7EB;
+}
+
+/* Timeline */
+.timeline {
+  max-width: 900px;
+  margin: 120px auto;
+  text-align: left;
+}
+
+.timeline-item {
+  padding: 25px 30px;
+  border-left: 4px solid #FACC15;
+  margin-bottom: 30px;
+  background: rgba(2,6,23,0.7);
+  border-radius: 12px;
+}
+
+.timeline-item h3 {
+  color: #FACC15;
+  margin-bottom: 8px;
+}
+
+.timeline-item p {
+  color: #D1D5DB;
+}
+
+/* About CTA spacing */
+.about-page .cta-section {
+  margin-top: 140px;
+}
+/* About Page Brand Statement */
+
+.brand-statement {
+  max-width: 700px;
+  margin: 40px auto 0;
+  padding: 25px 30px;
+  border-left: 4px solid #FACC15;
+  background: rgba(250,204,21,0.05);
+  font-style: italic;
+  font-size: 1.1rem;
+  color: #E5E7EB;
+  line-height: 1.7;
+}
+/* About Page Results Bar */
+
+.results-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+  margin: 40px auto;
+  max-width: 900px;
+}
+
+.result {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(250,204,21,0.2);
+  border-radius: 15px;
+  padding: 25px 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.result h3 {
+  font-size: 2rem;
+  color: #FACC15;
+  margin-bottom: 10px;
+}
+
+.result p {
+  font-size: 0.95rem;
+  color: #D1D5DB;
+  letter-spacing: 0.5px;
+}
